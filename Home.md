@@ -67,4 +67,4 @@ We value security.
 
 ## ALSO SEE
 
-[Reinventing the wheel: libmc](http://www.slideshare.net/MyauTsaiPan/reinventing-the-wheel-libmc)
+Slide: [Reinventing the wheel: libmc](http://www.slideshare.net/MyauTsaiPan/reinventing-the-wheel-libmc)
