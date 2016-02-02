@@ -48,7 +48,7 @@ BufferReader   Parser   BufferWriter
 
 ## Internal Details
 
-Dynamic memory allocation and memory-copy are slow, so we tried our best to avoid them. 
+##### Dynamic memory allocation and memory-copy are slow, so we tried our best to avoid them. 
 
 * [Pre-allocation in BufferReader](Pre-allocation-in-BufferReader)
 * [Use sendmsg instead of send](Use-sendmsg-instead-of-send)
