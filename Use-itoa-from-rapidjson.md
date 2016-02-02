@@ -1,0 +1,1 @@
+Conversion from integer to string is [quite slow](https://github.com/miloyip/itoa-benchmark) if using `sprintf`, an `itoa` function from [rapidjson::internal](https://github.com/miloyip/rapidjson/blob/master/include/rapidjson/internal/itoa.h) is used in libmc.
