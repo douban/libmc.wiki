@@ -54,6 +54,9 @@ Dynamic memory allocation and memory-copy are slow, so we tried our best to avoi
 * [Use sendmsg instead of send](Use-sendmsg-instead-of-send)
 * [Use itoa from rapidjson](Use-itoa-from-rapidjson)
 * [SmallVector for collecting results](SmallVector-for-collecting-results)
+
+We value security.
+
 * [Security concern](Security-concern)
 
 ## Developments
