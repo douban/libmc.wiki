@@ -50,15 +50,12 @@ BufferReader   Parser   BufferWriter
 
 ##### Dynamic memory allocation and memory-copy are slow, so we tried our best to avoid them. 
 
-* [Pre-allocation in BufferReader](Pre-allocation-in-BufferReader)
-* [Use sendmsg instead of send](Use-sendmsg-instead-of-send)
+* Memory Efficiency
+  * [Pre-allocation in BufferReader](Pre-allocation-in-BufferReader)
+  * [Use sendmsg instead of send](Use-sendmsg-instead-of-send)
+  * [SmallVector for collecting results](SmallVector-for-collecting-results)
 * [Use itoa from rapidjson](Use-itoa-from-rapidjson)
-* [SmallVector for collecting results](SmallVector-for-collecting-results)
-
-We value security.
-
 * [Security concern](Security-concern)
-
 ## Developments
 
 * [Memory check](Memory-check)
