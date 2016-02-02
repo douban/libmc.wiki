@@ -9,7 +9,7 @@ Update: Golang version of libmc is now in beta, checkout [golibmc](https://githu
 
 ## Features
 
-* Server aliases support
+* [Server aliases support](Server-aliases-support)
 * Memory efficient
 * TCP I/O multiplexing
 * Lazy-connecting
