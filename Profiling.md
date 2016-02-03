@@ -1,4 +1,4 @@
-If it's slow when you're using libmc or you want to make it faster, you should profile it. The recommended tool is `callgrind`.
+If it's slow when you're using libmc or you want to make it faster, you should profile it to find the bottleneck. The recommended tool is `callgrind`.
 
 First call the function you think it is slow in `tests/profile_client.cpp` and build it:
 
@@ -26,7 +26,7 @@ $ valgrind --tool=callgrind ./tests/profile_client
 ==18375== I   refs:      666,129,640
 ```
 
-then, you'll find the output file  `callgrind.out.18375` (`18375` is the pid). If you are using OS X or Linux, you can open the call-graph using [qcachegrind/kcachegrind](http://kcachegrind.sourceforge.net/html/Home.html).
+You'll find the output file  `callgrind.out.18375` (`18375` is the pid). If you are using OS X or Linux, you can open the call-graph using [qcachegrind/kcachegrind](http://kcachegrind.sourceforge.net/html/Home.html). Then you'll find the bottleneck.
 
 
 ![](http://i.imgur.com/wCpaF0c.jpg)
