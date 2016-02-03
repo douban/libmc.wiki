@@ -26,7 +26,7 @@ $ valgrind --tool=callgrind ./tests/profile_client
 ==18375== I   refs:      666,129,640
 ```
 
-You'll find the output file  `callgrind.out.18375` (`18375` is the pid). If you are using OS X or Linux, you can open the call-graph using [qcachegrind/kcachegrind](http://kcachegrind.sourceforge.net/html/Home.html). Then you'll find the bottleneck.
+You'll find the output file  `callgrind.out.18375` (`18375` is the pid). If you are using OS X or Linux, you can open the call-graph using [qcachegrind/kcachegrind](https://kcachegrind.github.io/html/Home.html). Then you'll find the bottleneck.
 
 
 ![](http://i.imgur.com/wCpaF0c.jpg)
