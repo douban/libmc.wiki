@@ -36,11 +36,11 @@ while not_done:
     
 ```
 
-This's the I/O multiplexing model, you can find the related code [here](https://github.com/douban/libmc/blob/4f4efd1/src/ConnectionPool.cpp#L364-L483).
+This's the I/O multiplexing model.
 ![I/O Multiplexing Model](http://imgur.com/Ezqfs4V.jpg)
 
 * * *
 
-The I/O multiplexing model is used in libmc
+The I/O multiplexing model is used in libmc. You can find the related code [here](https://github.com/douban/libmc/blob/4f4efd1/src/ConnectionPool.cpp#L364-L483)
 
-two images in this page is from [Week11-Select](http://www.cs.toronto.edu/~krueger/csc209h/f05/lectures/Week11-Select.pdf)
+Two images in this page are from [Week11-Select](http://www.cs.toronto.edu/~krueger/csc209h/f05/lectures/Week11-Select.pdf)
