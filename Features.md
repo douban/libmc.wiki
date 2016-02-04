@@ -49,4 +49,4 @@ _This feature is deprecated since retrieving a large value may raise high networ
 If failover is enabled, when a connection is broken, it will be mark as dead and ejected out of the consistent hash ring for a few seconds(5s by default, controlled by `libmc.MC_RETRY_TIMEOUT`).
 If failover is disabled, when a connection is broken,it will be mark as dead for a few seconds, but it will not be ejected out of the consistent hash ring. During the dead period, requesting keys routed to that connection(memcached server) will return failures.
 
-Failed is disabled by default. If you're using libmc in a distributed environment, it's also not recommended to enable this feature. If one of the libmc client failed-over but others don't, consistency issue will raise. It's recommended to implement failover in higher level.
+Auto failover is disabled by default. If you're using libmc in a distributed environment, it's also not recommended to enable this feature. If one of the libmc clients failed-over but others don't, consistency issue will raise. It's recommended to implement failover in higher level.
