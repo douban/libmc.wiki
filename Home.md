@@ -6,15 +6,6 @@ The python version of libmc can be considered as a drop in replacement for [libm
 
 Update: Golang version of libmc is now in beta, checkout [golibmc](https://github.com/douban/libmc/blob/master/src/golibmc.go).
 
-
-## Features
-
-* [Server aliases support](Server-aliases-support)
-* Memory efficient
-* TCP I/O multiplexing
-* Lazy-connecting
-
-
 ## Overview
 
 Internal classes:
@@ -46,21 +37,23 @@ BufferReader   Parser   BufferWriter
 * **DataBlock**: wrapper for each continuous memory space 
 
 
-## Internal Details
+## Table of Contents
 
-##### Dynamic memory allocation and memory-copy are slow, so we tried our best to avoid them. 
-
-* Memory Efficiency
-  * [Pre-allocation in BufferReader](Pre-allocation-in-BufferReader)
-  * [Use sendmsg instead of send](Use-sendmsg-instead-of-send)
-  * [SmallVector for retrieval results](SmallVector-for-collecting-results)
-* [Use itoa from rapidjson](Use-itoa-from-rapidjson)
-* [Security concern](Security-concern)
-## Developments
-
-* [Memory check](Memory-check)
-* [Profiling](Profiling)
-* [Benchmark](Benchmark)
+* [Build and Installation](Build-and-installation)
+* [Configuration](Configuration)
+* [Features](Features)
+* **Internal Details**
+  * Memory Efficiency
+    * [Pre-allocation in BufferReader](Pre-allocation-in-BufferReader)
+    * [Use sendmsg instead of send](Use-sendmsg-instead-of-send)
+    * [SmallVector for retrieval results](SmallVector-for-retrieval-results)
+  * [TCP I/O multiplexing](TCP-I-O-multiplexing)
+  * [Use itoa from rapidjson](Use-itoa-from-rapidjson)
+  * [Security concern](Security-concern)
+* **Developments**
+  * [Memory check](Memory-check)
+  * [Profiling](Profiling)
+  * [Benchmark](Benchmark)
 
 ## ALSO SEE
 
