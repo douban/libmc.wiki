@@ -71,7 +71,7 @@ And now you find it.
 
 * * *
 
-To find a memory leak in libmc, you should call your suspect in an executable file first. Simply you can add it to `tests/profile_client.cpp` and compile it:
+To find a memory leak in libmc, you should call the suspect code in an executable file first. Simply you can add it to `tests/profile_client.cpp` and compile it:
 
 ```
 mkdir -p build
