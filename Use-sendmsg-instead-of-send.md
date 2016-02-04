@@ -1,5 +1,5 @@
 
-When dispatching differnent keys to different `Connection`s, `BufferWritter` is used to storage fragments before send them to memcached servers.
+When dispatching differnent keys to different `Connection`s, `BufferWritter`s in each `Connection` are used to storage fragments before send them to corresponding memcached servers.
 
 Suppose we want to retrieve key `"foo"` from a memcached server:
 
