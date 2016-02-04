@@ -1,6 +1,6 @@
 ## Welcome to libmc
 
-lib**mc** is a fast and lightweight memcached client library for C++/Python/Golang without any other dependencies in runtime. The internal part is written in C++, and the Python wrapper and Golang wrapper are written mainly in Cython and cgo.
+lib**mc** is a fast and lightweight memcached client library for C++/Python/Golang without any other dependencies in runtime. The internal part is written in C++. The Python wrapper is written mainly in Cython and the Golang wrapper is written mainly in cgo.
 
 The python version of libmc can be considered as a drop in replacement for [libmemcached](http://libmemcached.org/libMemcached.html) and [python-libmemcached](https://github.com/douban/python-libmemcached).
 
