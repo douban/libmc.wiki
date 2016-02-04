@@ -11,7 +11,7 @@
   * [TCP I/O multiplexing](TCP-I-O-multiplexing)
   * [Use itoa from rapidjson](Use-itoa-from-rapidjson)
   * [Security concern](Security-concern)
-* Developments
+* **Developments**
   * [Memory check](Memory-check)
   * [Profiling](Profiling)
   * [Benchmark](Benchmark)
