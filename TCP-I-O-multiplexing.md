@@ -1,4 +1,4 @@
-Given command `GET foo bar`, Suppose we need to retrieve key `"foo"` from memcached server A and key `"bar"` from memcached server B. The simplest way is to retrieve them one by one:
+Given command `GET foo bar`, suppose we need to retrieve key `"foo"` from memcached server A and key `"bar"` from memcached server B. The simplest way is to retrieve them one by one:
 
 ```python
 send "GET foo\r\n" to mc A
@@ -10,7 +10,7 @@ recv from mc B
 This's the blocking I/O model.
 ![Blocking I/O Model](http://imgur.com/EZsLrqT.jpg)
 
-When `recv` from mc A is blocked by mc A while it's ready to `send` to mc B, we have to wait here and doing nothing. The solution is to use I/O multiplex:
+When `recv` from mc A is blocked by mc A but it's ready to `send` to mc B, we have to wait here and doing nothing. The solution is to use I/O multiplex:
 
 ```python
 
