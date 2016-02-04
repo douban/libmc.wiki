@@ -1,7 +1,7 @@
 
 When dispatching differnent keys to different `Connection`s, `BufferWritter` is used to storage fragments before send them to memcached servers.
 
-Suppose given command `GET foo bar` and the input keys are 2 strings(char\*): `"foo"` and `"bar"`, and we need to dispatch `"foo"` to connection A and `"bar"` to connection B. We have 2 choices if we don't use `sendmsg`:
+Suppose we want to retrieve key `"foo"` from a memcached server:
 
 1. use `send` without memory copying:
 
